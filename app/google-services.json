@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138976407580",
+    "project_id": "tech-mobiles-4e6ab",
+    "storage_bucket": "tech-mobiles-4e6ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138976407580:android:83b933f40d7fc4c4592fd9",
+        "android_client_info": {
+          "package_name": "com.javainstitute.techmobiles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3kscpLxPpyh3RXFYzv7bMAAKbycOHSjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="@color/material_dynamic_neutral30"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <ImageView
+        android:id="@+id/imageViewCartItem"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:background="@drawable/gray_bg"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="@+id/textViewCartItemPrice"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textViewCartItemTitle" />
+
+    <TextView
+        android:id="@+id/textViewCartItemTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="TextView"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewRemove"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/imageViewCartItem"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textViewCartItemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintBottom_toBottomOf="@+id/textViewCartItemSubTotal"
+        app:layout_constraintStart_toEndOf="@+id/imageViewCartItem"
+        app:layout_constraintTop_toTopOf="@+id/textViewCartItemSubTotal" />
+
+    <TextView
+        android:id="@+id/textViewCartItemSubTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="TextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewPlus" />
+
+    <ImageView
+        android:id="@+id/imageViewRemove"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/close" />
+
+    <TextView
+        android:id="@+id/textViewPlus"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginEnd="100dp"
+        android:background="@drawable/gray_bg1"
+        android:fontFamily="@font/montserrat_bold"
+        android:gravity="center"
+        android:text="+"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewCartItemTitle" />
+
+    <TextView
+        android:id="@+id/textViewMinus"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/gray_bg1"
+        android:fontFamily="@font/montserrat_bold"
+        android:gravity="center"
+        android:text="-"
+        app:layout_constraintEnd_toStartOf="@+id/textViewCartItemQuantity"
+        app:layout_constraintTop_toBottomOf="@+id/textViewCartItemTitle" />
+
+    <TextView
+        android:id="@+id/textViewCartItemQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/montserrat_bold"
+        android:gravity="center"
+        android:text="0"
+        app:layout_constraintBottom_toBottomOf="@+id/textViewPlus"
+        app:layout_constraintEnd_toStartOf="@+id/textViewPlus"
+        app:layout_constraintTop_toTopOf="@+id/textViewPlus"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

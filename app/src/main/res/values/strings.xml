@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Tech Mobiles</string>
+    <string name="text1">Sign In Here</string>
+    <string name="text2">Welcome to</string>
+    <string name="text3">Sign In</string>
+    <string name="text4">Email</string>
+    <string name="text5">Password</string>
+    <string name="text6">Already have an Account? Sign In</string>
+    <string name="text7">Register Now</string>
+    <string name="text8">New to Tech Mobiles? Sign Up</string>
+    <string name="text9">Create Account</string>
+    <string name="text10">Full Name</string>
+    <string name="text11">Mobile</string>
+    <string name="text12">Welcome Back</string>
+    <string name="text13">Home</string>
+    <string name="text14">Cart</string>
+    <string name="text15">Profile</string>
+    <string name="text16">Tech Mobiles</string>
+    <string name="text17">My profile</string>
+    <string name="text18">Add Products</string>
+    <string name="text19">My Products</string>
+    <string name="text20">My Orders</string>
+    <string name="text21">Logout</string>
+    <string name="text22">Manage Products</string>
+    <string name="text23">Manage Users</string>
+    <string name="text24">Manage Orders</string>
+    <string name="text25">Monitoring</string>
+    <string name="text26">Admin Dashboard</string>
+    <string name="text27">Address Line 1</string>
+    <string name="text28">Address Line 2</string>
+    <string name="text29">City</string>
+    <string name="text30">Postal Code</string>
+    <string name="text31">Update Details</string>
+
+    <string name="text32">Title</string>
+    <string name="text33">Description</string>
+    <string name="text34">Brand</string>
+    <string name="text35">Memory</string>
+    <string name="text36">Storage</string>
+    <string name="text37">Condition</string>
+    <string name="text38">Quantity</string>
+    <string name="text39">Price</string>
+    <string name="text40">Register</string>
+
+    <string name="text41">Brand : </string>
+    <string name="text42">Memory : </string>
+    <string name="text43">Storage : </string>
+    <string name="text44">Condition : </string>
+    <string name="text45">Quantity : </string>
+    <string name="text46">Add to cart</string>
+
+
+    <string name="text47">Approve</string>
+    <string name="text48">Reject</string>
+
+    <string name="text49">Status : </string>
+    <string name="text50">Update Product</string>
+
+    <string name="text51">Block</string>
+    <string name="text52">Unblock</string>
+
+    <string name="text53">My Cart</string>
+    <string name="text54">Order Summary</string>
+    <string name="text55">Subtotal</string>
+    <string name="text56">Shipping Fee</string>
+    <string name="text57">Total</string>
+    <string name="text58">Shipping address same as my current address.</string>
+    <string name="text59">Save Address</string>
+    <string name="text60">Shipping Details</string>
+    <string name="text61">Pay with</string>
+    <string name="text62">Place Order</string>
+
+    <string name="text63">Order ID : </string>
+    <string name="text64">Date : </string>
+    <string name="text65">Total : </string>
+    <string name="text67">Status : </string>
+    <string name="text68">Processing</string>
+    <string name="text69">Shipping</string>
+    <string name="text70">Completed</string>
+    <string name="text71">Update Status</string>
+    <string name="text72">Tracking Code : </string>
+    <string name="text73">Update Tracking Code</string>
+
+    <string name="text74">Order Details</string>
+    <string name="text75">Product</string>
+    <string name="text76">Subtotal : </string>
+    <string name="text77">Shipping : </string>
+    <string name="text78">Payment Method : </string>
+    <string name="text79">Billing Address</string>
+    <string name="text80">Shipping Address</string>
+
+    <string name="text81">Track Your Order</string>
+
+    <string name="text82">Enable</string>
+    <string name="text83">Disable</string>
+
+
+    <string name="text84">Choose by Popular Brands :</string>
+    <string name="text85">No 117</string>
+    <string name="text86">Barnes Ratwatta Mawatha</string>
+    <string name="text87">Balangoda</string>
+    <string name="text88">+94 760436737</string>
+    <string name="text89">madhushanlakshitha999@gmail.com</string>
+
+    <string name="text90">Select Product Image</string>
+
+    <string name="text91">Update</string>
+
+    <string name="text92">Best-selling product</string>
+    <string name="text93">In stock :</string>
+    <string name="text94">Sold :</string>
+
+
+    <string name="title_activity_profile">ProfileActivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

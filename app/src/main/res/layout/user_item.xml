@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/gray_bg2"
+    android:padding="10dp">
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imageViewManageUser"
+        android:layout_width="145dp"
+        android:layout_height="145dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/roundedImageView"
+        app:srcCompat="@drawable/profile" />
+
+    <TextView
+        android:id="@+id/textViewManageUserName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="TextView"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageViewManageUser"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textViewManageUserEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageViewManageUser"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserName" />
+
+    <TextView
+        android:id="@+id/textViewManageUserMobile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintStart_toEndOf="@+id/imageViewManageUser"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserEmail" />
+
+    <TextView
+        android:id="@+id/textViewManageUserAddressLine1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserMobile" />
+
+    <TextView
+        android:id="@+id/textViewManageUserAddressLine2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintStart_toStartOf="@+id/textViewManageUserAddressLine1"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserAddressLine1" />
+
+    <TextView
+        android:id="@+id/textViewManageUserCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintStart_toStartOf="@+id/textViewManageUserAddressLine2"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserAddressLine2" />
+
+    <TextView
+        android:id="@+id/textViewManageUserPostalCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat_regular"
+        android:text="TextView"
+        app:layout_constraintStart_toStartOf="@+id/textViewManageUserCity"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserCity" />
+
+    <Button
+        android:id="@+id/buttonBlockUser"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="@color/color3"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="@string/text51"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@+id/buttonUnblockUser"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewManageUserPostalCode" />
+
+    <Button
+        android:id="@+id/buttonUnblockUser"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:backgroundTint="@color/color1"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="@string/text52"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/buttonBlockUser"
+        app:layout_constraintTop_toTopOf="@+id/buttonBlockUser" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_item_manage_products"
+        android:icon="@drawable/product_management"
+        android:title="@string/text22"/>
+
+    <item
+        android:id="@+id/menu_item_manage_users"
+        android:icon="@drawable/manage_users"
+        android:title="@string/text23"/>
+
+    <item
+        android:id="@+id/menu_item_manage_orders"
+        android:icon="@drawable/manage_orders"
+        android:title="@string/text24"/>
+
+    <item
+        android:id="@+id/menu_item_monitoring"
+        android:icon="@drawable/monitoring"
+        android:title="@string/text25"/>
+
+    <item
+        android:id="@+id/menu_item_logout"
+        android:icon="@drawable/logout"
+        android:title="@string/text21"/>
+
+</menu>
